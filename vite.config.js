@@ -23,7 +23,7 @@ export default defineConfig({
       ],
     }),
   ],
-  base:'/Scale-DiT-page',
+  base:'/HierEdit-page',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
