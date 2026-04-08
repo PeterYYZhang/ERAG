@@ -58,19 +58,13 @@ const emphases = [
 const buttons = [
   {
     disabled: false,
-    name: "Full Paper",
+    name: "HierEdit",
     link: fullPaperPdf,
     component: Document
   },
   {
     disabled: false,
-    name: "Paper (PDF)",
-    link: "https://arxiv.org/pdf/2510.16325.pdf",
-    component: Document
-  },
-  {
-    disabled: false,
-    name: "arXiv",
+    name: "UltraGen",
     link: "https://arxiv.org/abs/2510.16325",
     component: Link
   },
