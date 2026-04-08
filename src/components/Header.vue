@@ -4,7 +4,7 @@ import { SuccessFilled } from '@element-plus/icons-vue'
 
 // 项目主页
 const logo = {
-    name: "Scale-DiT",
+    name: "HierEdit",
     link: "https://arxiv.org/abs/2510.16325",
 }
 

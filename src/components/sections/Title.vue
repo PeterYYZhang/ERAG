@@ -1,12 +1,13 @@
 <script lang="ts" setup>
 
 import { Document, Link, Files } from '@element-plus/icons-vue'
+import fullPaperPdf from '../../assets/images/CVPR_2026__camera_ready_.pdf'
 
 // logo地址，没有则置为""即可
 const logo = ''
 
 // 标题
-const title = 'Scale-DiT: Ultra-High-Resolution Image Generation with Hierarchical Local Attention'
+const title = 'HierEdit: Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing'
 
 // 标题颜色
 const title_color = '#000000'
@@ -43,17 +44,24 @@ const addresses = []
 const con_and_corresponding_author = ""
 
 // 最新消息
-const news = "arXiv preprint (Oct 2025): 2510.16325"
+const news = "Accepted by CVPR 2026!!"
 
 // 强调内容
 const emphases = [
-  "Ultra-high-resolution text-to-image generation with hierarchical local attention.",
-  "Near-linear attention complexity via fixed-size local windows + low-res global guidance.",
-  "Scales to 4K×4K without additional high-resolution training data."
+  "Region-aware hierarchical diffusion for efficient high-resolution editing.",
+  "Near-linear attention complexity via fixed-size local windows + low-resolution global guidance.",
+  "Scales to 4K×4K without additional high-resolution training data.",
+  "Based on My Previous Work: UltraGen",
 ]
 
 // 提供引导资料链接
 const buttons = [
+  {
+    disabled: false,
+    name: "Full Paper",
+    link: fullPaperPdf,
+    component: Document
+  },
   {
     disabled: false,
     name: "Paper (PDF)",
