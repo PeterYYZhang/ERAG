@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERAG — Efficient Resolution-Agnostic Generation &amp; Editing</title>
+  <meta name="description" content="ERAG: A research series on efficient, scalable, resolution-agnostic generation and editing for ultra-high-resolution images and long videos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-stars" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-logo">ERAG</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Efficient Resolution-Agnostic<br/>Generation &amp; Editing</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="team.html">Team</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.85 3.14 8.96 7.5 10.42.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 015.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.4.34.76 1.02.76 2.06 0 1.49-.01 2.69-.01 3.05 0 .29.2.64.76.53 4.35-1.47 7.49-5.58 7.49-10.42C23.01 5.24 18.27.5 12 .5z"/></svg>
+        </a>
+        <a href="mailto:yuyao.zhang.gr@dartmouth.edu" class="icon-btn" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="nav-glow" aria-hidden="true"></div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">
+        <span class="grad-text">Efficient. Scalable. Resolution-Agnostic.</span>
+      </h1>
+      <p class="hero-sub">Pushing the Limits of Ultra-High-Resolution Generation and Editing</p>
+
+      <ul class="feature-pills" role="list">
+        <li class="pill">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </span>
+          <div>
+            <div class="pill-title">Ultra-High Resolution</div>
+            <div class="pill-desc">Up to 8K &times; 8K</div>
+          </div>
+        </li>
+        <li class="pill">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
+          </span>
+          <div>
+            <div class="pill-title">Efficient Modeling</div>
+            <div class="pill-desc">Faster &amp; Cheaper</div>
+          </div>
+        </li>
+        <li class="pill">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20l9-9-5-5L3 14v6z"/><path d="M14 6l4 4"/></svg>
+          </span>
+          <div>
+            <div class="pill-title">Flexible Editing</div>
+            <div class="pill-desc">Text &amp; Image Guided</div>
+          </div>
+        </li>
+        <li class="pill">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="12" rx="2"/><path d="M17 10l4-2v8l-4-2z"/></svg>
+          </span>
+          <div>
+            <div class="pill-title">Long Video Generation</div>
+            <div class="pill-desc">Up to 8K &times; Long Duration</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="horizon" aria-hidden="true">
+      <div class="horizon-arc"></div>
+      <div class="horizon-glow"></div>
+      <div class="horizon-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="projects">
+    <div class="container">
+
+      <!-- Project 01 -->
+      <article class="project-card reveal" data-side="left">
+        <div class="card-text">
+          <div class="card-head">
+            <span class="card-index">01</span>
+            <span class="badge badge-review">Under Review</span>
+          </div>
+          <h2 class="card-title">UltraGen</h2>
+          <p class="card-tag">Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention</p>
+          <p class="card-desc">UltraGen generates ultra-high-resolution images up to 8K &times; 8K with a hierarchical local attention mechanism, preserving fine-grained details efficiently.</p>
+          <div class="card-links">
+            <a href="https://github.com/PeterYYZhang/Scale-DiT" target="_blank" rel="noopener" class="btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.85 3.14 8.96 7.5 10.42.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 015.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.4.34.76 1.02.76 2.06 0 1.49-.01 2.69-.01 3.05 0 .29.2.64.76.53 4.35-1.47 7.49-5.58 7.49-10.42C23.01 5.24 18.27.5 12 .5z"/></svg>
+              Code
+            </a>
+            <a href="https://arxiv.org/abs/2510.16325" target="_blank" rel="noopener" class="btn btn-paper">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 14h6M9 18h6"/></svg>
+              Paper
+              <span class="abstract-pop" role="tooltip">
+                <span class="abstract-pop-title">Abstract · arXiv 2510.16325</span>
+                <span class="abstract-pop-body">Ultra-high-resolution text-to-image generation is increasingly vital for applications requiring fine-grained textures and global structural fidelity, yet state-of-the-art models such as FLUX and SD3 remain confined to sub-2MP resolutions due to the quadratic complexity of attention and the scarcity of high-resolution training data. We present UltraGen, a framework that introduces hierarchical local attention with low-resolution global guidance, enabling efficient, scalable, semantically coherent synthesis at ultra-high resolutions. High-res latents are split into hardware-aligned fixed-size local windows to reduce attention from quadratic to near-linear, while a low-res latent with scaled positional embeddings injects global semantics as an anchor. A lightweight LoRA bridges global and local pathways, ensuring consistency across structure and detail. UltraGen reliably scales pretrained models beyond 8K with &gt;10× speed-up and significantly lower memory, achieving superior quality while maintaining efficiency.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="card-media">
+          <img src="assets/ultragen.jpg" alt="UltraGen results — ultra-high-resolution generated scenes" loading="lazy" onerror="this.replaceWith(window.__placeholder('UltraGen', '8K × 8K Generation'))" />
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="project-card reveal" data-side="right">
+        <div class="card-text">
+          <div class="card-head">
+            <span class="card-index">02</span>
+            <span class="badge badge-cvpr">CVPR 2026</span>
+          </div>
+          <h2 class="card-title">HierEdit</h2>
+          <p class="card-tag">Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing</p>
+          <p class="card-desc">HierEdit enables high-fidelity local editing and inpainting at ultra-high resolutions with region-aware hierarchical diffusion, supporting both instruction editing and text-/image-guided inpainting.</p>
+          <div class="card-links">
+            <a href="#" class="btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.85 3.14 8.96 7.5 10.42.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 015.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.4.34.76 1.02.76 2.06 0 1.49-.01 2.69-.01 3.05 0 .29.2.64.76.53 4.35-1.47 7.49-5.58 7.49-10.42C23.01 5.24 18.27.5 12 .5z"/></svg>
+              Code
+            </a>
+            <a href="https://arxiv.org/abs/2605.17294" target="_blank" rel="noopener" class="btn btn-paper">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 14h6M9 18h6"/></svg>
+              Paper
+              <span class="abstract-pop" role="tooltip">
+                <span class="abstract-pop-title">Abstract · arXiv 2605.17294</span>
+                <span class="abstract-pop-body">High-resolution image editing is essential for professional and creative applications, yet existing multimodal diffusion-based editors remain computationally inefficient and constrained to low resolutions. Current approaches redundantly process the entire image canvas or rely on large-scale high-resolution datasets, resulting in substantial training and inference costs. We introduce HierEdit, a region-aware hierarchical diffusion framework for efficient, scalable high-resolution editing. Our method first edits a low-resolution proxy using an off-the-shelf editor to generate a reference and localize modified regions. A hierarchical local-window MMDiT then refines only edited regions within the original high-res image while reusing the unaltered regions as conditioning. The low-res proxy further provides structural guidance and intermediate denoising supervision, ensuring consistent global semantics without full-resolution attention. HierEdit enables fast, high-fidelity editing up to 4K without specialized high-res training data, while significantly accelerating inference.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="card-media">
+          <img src="assets/hieredit.jpg" alt="HierEdit results — region-aware high-resolution editing" loading="lazy" onerror="this.replaceWith(window.__placeholder('HierEdit', 'Region-Aware Editing'))" />
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="project-card reveal" data-side="left">
+        <div class="card-text">
+          <div class="card-head">
+            <span class="card-index">03</span>
+            <span class="badge badge-review">Under Review</span>
+          </div>
+          <h2 class="card-title">AtlasVid</h2>
+          <p class="card-tag">Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling</p>
+          <p class="card-desc">AtlasVid generates ultra-high-resolution long videos up to 8K and hundreds of frames with decoupled global-local modeling, achieving strong efficiency and visual quality.</p>
+          <div class="card-links">
+            <a href="#" class="btn is-pending" aria-disabled="true" onclick="event.preventDefault()">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.85 3.14 8.96 7.5 10.42.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 015.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.4.34.76 1.02.76 2.06 0 1.49-.01 2.69-.01 3.05 0 .29.2.64.76.53 4.35-1.47 7.49-5.58 7.49-10.42C23.01 5.24 18.27.5 12 .5z"/></svg>
+              Coming Soon
+            </a>
+            <a href="https://arxiv.org/abs/2605.16649" target="_blank" rel="noopener" class="btn btn-paper">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 14h6M9 18h6"/></svg>
+              Paper
+              <span class="abstract-pop" role="tooltip">
+                <span class="abstract-pop-title">Abstract · arXiv 2605.16649</span>
+                <span class="abstract-pop-body">Recent diffusion-based video generators have achieved remarkable visual fidelity and prompt controllability, yet scaling them to ultra-high-resolution (UHR) long videos remains prohibitively expensive. We present AtlasVid, which decouples global and local modeling: a low-resolution, low-FPS global semantic proxy is generated via temporally scaled RoPE, while a high-resolution detail branch performs joint denoising within local spatiotemporal windows. Trained in a resolution-agnostic fashion at 720P, AtlasVid generalizes to 4K and beyond for videos exceeding 10 seconds, achieving a 60.9× speed-up over native 4K generators while maintaining superior visual quality and requiring significantly reduced training overhead.</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="card-media">
+          <img src="assets/atlasvid.jpg" alt="AtlasVid results — long ultra-high-resolution video generation" loading="lazy" onerror="this.replaceWith(window.__placeholder('AtlasVid', '8K · Long Video'))" />
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="about" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-title">About This Series</h3>
+        <p class="footer-text">We explore efficient, scalable, and resolution-agnostic models for image and video generation &amp; editing. Our goal is to make ultra-high-resolution content creation more accessible and efficient for all lab and personal use at universities.</p>
+      </div>
+      <div>
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-list">
+          <li><a href="#projects">Projects <span aria-hidden="true">›</span></a></li>
+          <li><a href="team.html">Team <span aria-hidden="true">›</span></a></li>
+          <li><a href="mailto:yuyao.zhang.gr@dartmouth.edu">Contact <span aria-hidden="true">›</span></a></li>
+        </ul>
+      </div>
+      <div id="team">
+        <h3 class="footer-title">Connect</h3>
+        <div class="footer-icons">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.85 3.14 8.96 7.5 10.42.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.05-3.05.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.69.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 015.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.4.34.76 1.02.76 2.06 0 1.49-.01 2.69-.01 3.05 0 .29.2.64.76.53 4.35-1.47 7.49-5.58 7.49-10.42C23.01 5.24 18.27.5 12 .5z"/></svg>
+          </a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" class="icon-btn" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21l-6.49 7.41L22 22h-6.828l-4.77-6.235L4.8 22H2.04l6.94-7.93L2 2h6.914l4.314 5.687L18.244 2zm-2.39 18h1.882L7.2 4H5.235L15.854 20z"/></svg>
+          </a>
+          <a href="mailto:yuyao.zhang.gr@dartmouth.edu" class="icon-btn" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 ERAG Team. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
