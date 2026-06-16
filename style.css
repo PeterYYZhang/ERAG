@@ -661,8 +661,8 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
   margin-bottom: 56px;
 }
 
@@ -694,6 +694,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 
 .team-avatar {
+  position: relative;
   width: 72px;
   height: 72px;
   border-radius: 50%;
@@ -702,6 +703,15 @@ ul { list-style: none; padding: 0; margin: 0; }
   display: grid;
   place-items: center;
   box-shadow: 0 0 28px rgba(90,170,255,0.18);
+  overflow: hidden;
+}
+.team-avatar-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
 }
 .team-avatar-initials {
   font-family: 'Space Grotesk', sans-serif;
@@ -739,6 +749,11 @@ ul { list-style: none; padding: 0; margin: 0; }
   background: linear-gradient(90deg, rgba(155,108,255,0.22), rgba(77,141,255,0.18));
   border-color: rgba(155,108,255,0.5);
   color: #c9b3ff;
+}
+.team-role-collab {
+  background: linear-gradient(90deg, rgba(255,180,120,0.16), rgba(255,120,180,0.14));
+  border-color: rgba(255,180,120,0.45);
+  color: #ffd1a8;
 }
 
 .team-name {
@@ -817,7 +832,7 @@ ul { list-style: none; padding: 0; margin: 0; }
   color: var(--text);
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
   .team-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 @media (max-width: 720px) {
