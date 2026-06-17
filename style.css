@@ -90,7 +90,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 
 /* All content sits above background layers */
-.nav, .hero, .projects, .footer { position: relative; z-index: 2; }
+.nav, .hero, .projects, .footer, .team-hero, .team-section { position: relative; z-index: 2; }
 
 /* =========================================================
    NAV
@@ -184,7 +184,25 @@ ul { list-style: none; padding: 0; margin: 0; }
   text-align: center;
   overflow: hidden;
 }
-.hero-inner { width: min(1180px, 92%); margin: 0 auto; }
+.hero::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -40px;
+  transform: translateX(-50%);
+  width: min(1800px, 130%);
+  height: 520px;
+  background-image: url("assets/bg/earth-horizon.jpg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  mask-image: radial-gradient(ellipse 75% 90% at 50% 60%, #000 30%, rgba(0,0,0,0.55) 60%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 90% at 50% 60%, #000 30%, rgba(0,0,0,0.55) 60%, transparent 85%);
+  opacity: 0.55;
+  z-index: 0;
+  pointer-events: none;
+}
+.hero-inner { width: min(1180px, 92%); margin: 0 auto; position: relative; z-index: 2; }
 .hero-title {
   font-family: 'Space Grotesk', 'Inter', sans-serif;
   font-weight: 700;
@@ -627,8 +645,9 @@ ul { list-style: none; padding: 0; margin: 0; }
 .team-hero {
   position: relative;
   z-index: 2;
-  padding: 80px 0 24px;
+  padding: 90px 0 140px;
   text-align: center;
+  overflow: hidden;
 }
 .team-eyebrow {
   font-family: 'Space Grotesk', sans-serif;
@@ -836,7 +855,7 @@ ul { list-style: none; padding: 0; margin: 0; }
   .team-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 @media (max-width: 720px) {
-  .team-hero { padding: 60px 0 18px; }
+  .team-hero { padding: 60px 0 110px; }
   .team-grid { grid-template-columns: 1fr; gap: 18px; }
   .team-contact { padding: 22px; flex-direction: column; align-items: stretch; }
   .team-contact-actions { flex-direction: column; }
