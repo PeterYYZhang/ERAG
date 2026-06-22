@@ -90,7 +90,7 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 
 /* All content sits above background layers */
-.nav, .hero, .projects, .footer, .team-hero, .team-section { position: relative; z-index: 2; }
+.nav, .hero, .news-ticker, .projects, .footer, .team-hero, .team-section { position: relative; z-index: 2; }
 
 /* =========================================================
    NAV
@@ -295,6 +295,88 @@ ul { list-style: none; padding: 0; margin: 0; }
 }
 
 /* =========================================================
+   NEWS TICKER
+   ========================================================= */
+.news-ticker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: min(1180px, 92%);
+  margin: 14px auto 0;
+  padding: 8px 16px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(10,20,36,0.7), rgba(6,12,24,0.7));
+  backdrop-filter: blur(8px) saturate(130%);
+  box-shadow: 0 8px 30px rgba(0,10,30,0.35);
+  overflow: hidden;
+}
+.news-ticker-label {
+  flex: 0 0 auto;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #9ecbff;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(120,180,255,0.10);
+  border: 1px solid rgba(120,180,255,0.25);
+}
+.news-ticker-viewport {
+  position: relative;
+  flex: 1 1 auto;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent 0, #000 32px, #000 calc(100% - 32px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 32px, #000 calc(100% - 32px), transparent 100%);
+}
+.news-ticker-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  white-space: nowrap;
+  animation: news-roll 40s linear infinite;
+  will-change: transform;
+}
+.news-ticker:hover .news-ticker-track { animation-play-state: paused; }
+.news-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #d2dcee;
+}
+.news-ticker-item .badge {
+  font-size: 9.5px;
+  padding: 3px 8px;
+  letter-spacing: 0.14em;
+  box-shadow: none;
+}
+.news-ticker-date {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #8aa3c8;
+}
+.news-ticker-text { color: #e6eefb; font-weight: 500; }
+.news-ticker-sep { color: rgba(158,203,255,0.4); font-size: 10px; }
+
+@keyframes news-roll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-ticker-track { animation: none; }
+}
+
+@media (max-width: 720px) {
+  .news-ticker { padding: 6px 10px; gap: 10px; }
+  .news-ticker-label { font-size: 9px; padding: 3px 8px; letter-spacing: 0.2em; }
+  .news-ticker-item { font-size: 12px; gap: 8px; }
+}
+
+/* =========================================================
    PROJECTS
    ========================================================= */
 .projects {
@@ -364,6 +446,12 @@ ul { list-style: none; padding: 0; margin: 0; }
   box-shadow: 0 0 14px rgba(90,170,255,0.18);
 }
 .badge-cvpr { background: linear-gradient(90deg, rgba(155,108,255,0.22), rgba(77,141,255,0.22)); }
+.badge-eccv {
+  background: linear-gradient(90deg, rgba(110,243,197,0.22), rgba(77,141,255,0.22));
+  border-color: rgba(110,243,197,0.5);
+  color: #d6fff0;
+  box-shadow: 0 0 14px rgba(110,243,197,0.22);
+}
 .badge-arxiv { background: linear-gradient(90deg, rgba(110,243,197,0.18), rgba(90,215,255,0.22)); }
 .badge-review {
   background: linear-gradient(90deg, rgba(255,180,90,0.18), rgba(255,120,180,0.18));
