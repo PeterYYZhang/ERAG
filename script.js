@@ -37,22 +37,4 @@
     div.appendChild(s);
     return div;
   };
-
-  // ---- Subtle parallax on hero horizon ----
-  const horizon = document.querySelector('.horizon');
-  if (horizon && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let raf = null;
-    window.addEventListener(
-      'scroll',
-      () => {
-        if (raf) return;
-        raf = requestAnimationFrame(() => {
-          const y = Math.min(window.scrollY, 400);
-          horizon.style.transform = `translateX(-50%) translateY(${y * 0.15}px)`;
-          raf = null;
-        });
-      },
-      { passive: true }
-    );
-  }
 })();
