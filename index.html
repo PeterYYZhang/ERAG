@@ -40,103 +40,81 @@
     </div>
   </header>
 
-  <!-- ============ NEWS TICKER ============ -->
-  <section id="news" class="news-ticker" aria-label="Latest news">
-    <div class="news-ticker-inner">
-      <span class="news-ticker-label">News</span>
-      <div class="news-ticker-viewport">
-        <div class="news-ticker-track">
-          <span class="news-ticker-item">
-            <span class="badge badge-neurips">NeurIPS 2026</span>
-            <span class="news-ticker-date">Nov 2026</span>
-            <span class="news-ticker-text">AtlasVid accepted to NeurIPS 2026 — Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling. Code is now available.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-          <span class="news-ticker-item">
-            <span class="badge badge-eccv">ECCV 2026</span>
-            <span class="news-ticker-date">Jun 2026</span>
-            <span class="news-ticker-text">UltraImageGen accepted to ECCV 2026 — Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-          <span class="news-ticker-item">
-            <span class="badge badge-cvpr">CVPR 2026</span>
-            <span class="news-ticker-date">Mar 2026</span>
-            <span class="news-ticker-text">HierEdit accepted to CVPR 2026 — Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-          <!-- duplicate for seamless loop -->
-          <span class="news-ticker-item" aria-hidden="true">
-            <span class="badge badge-neurips">NeurIPS 2026</span>
-            <span class="news-ticker-date">Nov 2026</span>
-            <span class="news-ticker-text">AtlasVid accepted to NeurIPS 2026 — Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling. Code is now available.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-          <span class="news-ticker-item" aria-hidden="true">
-            <span class="badge badge-eccv">ECCV 2026</span>
-            <span class="news-ticker-date">Jun 2026</span>
-            <span class="news-ticker-text">UltraImageGen accepted to ECCV 2026 — Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-          <span class="news-ticker-item" aria-hidden="true">
-            <span class="badge badge-cvpr">CVPR 2026</span>
-            <span class="news-ticker-date">Mar 2026</span>
-            <span class="news-ticker-text">HierEdit accepted to CVPR 2026 — Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing.</span>
-          </span>
-          <span class="news-ticker-sep" aria-hidden="true"></span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- ============ RIBBON ============ -->
+  <div class="ribbon">
+    <p>AtlasVid is accepted to NeurIPS 2026, and the code is now available. <a href="#atlasvid">Learn more <span aria-hidden="true">›</span></a></p>
+  </div>
 
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="container hero-inner">
+    <div class="container">
       <p class="hero-eyebrow">Efficient Resolution-Agnostic Generation &amp; Editing</p>
-      <h1 class="hero-title">Efficient. Scalable.<br /><span class="grad-text">Resolution-Agnostic.</span></h1>
+      <h1 class="hero-title"><span class="hero-title-muted">Efficient. Scalable.</span><br />Resolution-Agnostic.</h1>
       <p class="hero-sub">Pushing the limits of ultra-high-resolution generation and editing.</p>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">Explore projects</a>
         <a href="team.html" class="link-more">Meet the team <span aria-hidden="true">›</span></a>
       </div>
 
-      <ul class="feature-pills" role="list">
-        <li class="pill">
-          <span class="pill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </span>
-          <div>
-            <div class="pill-title">Ultra-High Resolution</div>
-            <div class="pill-desc">Up to 8K &times; 8K</div>
-          </div>
+      <ul class="stats" role="list">
+        <li>
+          <a class="stat" href="#ultraimagegen">
+            <span class="stat-num">8K&#8202;&times;&#8202;8K</span>
+            <span class="stat-label">ultra-high-resolution image generation</span>
+            <span class="stat-src">UltraImageGen <span aria-hidden="true">›</span></span>
+          </a>
         </li>
-        <li class="pill">
-          <span class="pill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
-          </span>
-          <div>
-            <div class="pill-title">Efficient Modeling</div>
-            <div class="pill-desc">Faster &amp; Cheaper</div>
-          </div>
+        <li>
+          <a class="stat" href="#hieredit">
+            <span class="stat-num">4K</span>
+            <span class="stat-label">region-aware editing, no high-res training data</span>
+            <span class="stat-src">HierEdit <span aria-hidden="true">›</span></span>
+          </a>
         </li>
-        <li class="pill">
-          <span class="pill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20l9-9-5-5L3 14v6z"/><path d="M14 6l4 4"/></svg>
-          </span>
-          <div>
-            <div class="pill-title">Flexible Editing</div>
-            <div class="pill-desc">Text &amp; Image Guided</div>
-          </div>
+        <li>
+          <a class="stat" href="#atlasvid">
+            <span class="stat-num">60.9&times;</span>
+            <span class="stat-label">faster than native 4K video generators</span>
+            <span class="stat-src">AtlasVid <span aria-hidden="true">›</span></span>
+          </a>
         </li>
-        <li class="pill">
-          <span class="pill-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="14" height="12" rx="2"/><path d="M17 10l4-2v8l-4-2z"/></svg>
-          </span>
-          <div>
-            <div class="pill-title">Long Video Generation</div>
-            <div class="pill-desc">Up to 8K &times; Long Duration</div>
-          </div>
+        <li>
+          <a class="stat" href="#superfine3d">
+            <span class="stat-num">4096&sup3;</span>
+            <span class="stat-label">detailed 3D geometry from a single image</span>
+            <span class="stat-src">SuperFine3D <span aria-hidden="true">›</span></span>
+          </a>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section id="news" class="news">
+    <div class="container news-inner">
+      <h2 class="news-title">News</h2>
+      <ol class="news-list">
+        <li class="news-item">
+          <time class="news-date" datetime="2026-11">Nov 2026</time>
+          <span class="venue venue-neurips">NeurIPS 2026</span>
+          <p class="news-text"><a href="#atlasvid">AtlasVid</a> is accepted to NeurIPS 2026. The code is now available on <a href="https://github.com/ziyang1106/AtlasVid" target="_blank" rel="noopener">GitHub</a>.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-11">Nov 2026</time>
+          <span class="venue venue-arxiv">arXiv</span>
+          <p class="news-text"><a href="#superfine3d">SuperFine3D</a> is released on <a href="https://arxiv.org/abs/2611.29630" target="_blank" rel="noopener">arXiv</a>.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-06">Jun 2026</time>
+          <span class="venue venue-eccv">ECCV 2026</span>
+          <p class="news-text"><a href="#ultraimagegen">UltraImageGen</a> is accepted to ECCV 2026.</p>
+        </li>
+        <li class="news-item">
+          <time class="news-date" datetime="2026-03">Mar 2026</time>
+          <span class="venue venue-cvpr">CVPR 2026</span>
+          <p class="news-text"><a href="#hieredit">HierEdit</a> is accepted to CVPR 2026.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -149,111 +127,127 @@
       </header>
 
       <!-- Project 01 -->
-      <article id="ultraimagegen" class="project-card reveal">
-        <div class="card-text">
-          <span class="badge badge-eccv">ECCV 2026</span>
-          <h3 class="card-title">UltraImageGen</h3>
-          <p class="card-tag">Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention</p>
-          <p class="card-desc">UltraImageGen generates ultra-high-resolution images up to 8K &times; 8K with a hierarchical local attention mechanism, preserving fine-grained details efficiently.</p>
-          <div class="card-links">
-            <a href="https://github.com/PeterYYZhang/Scale-DiT" target="_blank" rel="noopener" class="btn btn-primary">
-              <svg aria-hidden="true"><use href="#i-github"/></svg>
-              Code
-            </a>
-            <a href="https://arxiv.org/abs/2510.16325" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
-              <svg aria-hidden="true"><use href="#i-paper"/></svg>
-              Paper
-              <span class="abstract-pop" role="tooltip">
+      <article id="ultraimagegen" class="project reveal">
+        <div class="project-head">
+          <div class="project-intro">
+            <p class="project-meta"><span class="project-num">01</span><span class="venue venue-eccv">ECCV 2026</span></p>
+            <h3 class="project-title">UltraImageGen</h3>
+            <p class="project-tag">Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention</p>
+          </div>
+          <div class="project-body">
+            <p class="project-desc">UltraImageGen generates ultra-high-resolution images up to 8K &times; 8K with a hierarchical local attention mechanism, preserving fine-grained details efficiently.</p>
+            <div class="card-links">
+              <a href="https://github.com/PeterYYZhang/Scale-DiT" target="_blank" rel="noopener" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-github"/></svg>
+                Code
+              </a>
+              <a href="https://arxiv.org/abs/2510.16325" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
+                <svg aria-hidden="true"><use href="#i-paper"/></svg>
+                Paper
+                <span class="abstract-pop" role="tooltip">
                 <span class="abstract-pop-title">Abstract · arXiv 2510.16325</span>
                 <span class="abstract-pop-body">Ultra-high-resolution text-to-image generation is increasingly vital for applications requiring fine-grained textures and global structural fidelity, yet state-of-the-art models such as FLUX and SD3 remain confined to sub-2MP resolutions due to the quadratic complexity of attention and the scarcity of high-resolution training data. We present UltraImageGen, a framework that introduces hierarchical local attention with low-resolution global guidance, enabling efficient, scalable, semantically coherent synthesis at ultra-high resolutions. High-res latents are split into hardware-aligned fixed-size local windows to reduce attention from quadratic to near-linear, while a low-res latent with scaled positional embeddings injects global semantics as an anchor. A lightweight LoRA bridges global and local pathways, ensuring consistency across structure and detail. UltraImageGen reliably scales pretrained models beyond 8K with &gt;10× speed-up and significantly lower memory, achieving superior quality while maintaining efficiency.</span>
               </span>
-            </a>
+              </a>
+            </div>
           </div>
         </div>
-        <div class="card-media">
+        <figure class="project-figure">
           <img src="assets/ultragen.jpg" alt="UltraImageGen results — ultra-high-resolution generated scenes" loading="lazy" onerror="this.replaceWith(window.__placeholder('UltraImageGen', '8K × 8K Generation'))" />
-        </div>
+        </figure>
       </article>
 
       <!-- Project 02 -->
-      <article id="hieredit" class="project-card reveal">
-        <div class="card-text">
-          <span class="badge badge-cvpr">CVPR 2026</span>
-          <h3 class="card-title">HierEdit</h3>
-          <p class="card-tag">Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing</p>
-          <p class="card-desc">HierEdit enables high-fidelity local editing and inpainting at ultra-high resolutions with region-aware hierarchical diffusion, supporting both instruction editing and text-/image-guided inpainting.</p>
-          <div class="card-links">
-            <a href="https://peteryyzhang.github.io/HierEdit-page/" target="_blank" rel="noopener" class="btn btn-primary">
-              <svg aria-hidden="true"><use href="#i-github"/></svg>
-              Code
-            </a>
-            <a href="https://arxiv.org/abs/2605.17294" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
-              <svg aria-hidden="true"><use href="#i-paper"/></svg>
-              Paper
-              <span class="abstract-pop" role="tooltip">
+      <article id="hieredit" class="project reveal">
+        <div class="project-head">
+          <div class="project-intro">
+            <p class="project-meta"><span class="project-num">02</span><span class="venue venue-cvpr">CVPR 2026</span></p>
+            <h3 class="project-title">HierEdit</h3>
+            <p class="project-tag">Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing</p>
+          </div>
+          <div class="project-body">
+            <p class="project-desc">HierEdit enables high-fidelity local editing and inpainting at ultra-high resolutions with region-aware hierarchical diffusion, supporting both instruction editing and text-/image-guided inpainting.</p>
+            <div class="card-links">
+              <a href="https://peteryyzhang.github.io/HierEdit-page/" target="_blank" rel="noopener" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-github"/></svg>
+                Code
+              </a>
+              <a href="https://arxiv.org/abs/2605.17294" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
+                <svg aria-hidden="true"><use href="#i-paper"/></svg>
+                Paper
+                <span class="abstract-pop" role="tooltip">
                 <span class="abstract-pop-title">Abstract · arXiv 2605.17294</span>
                 <span class="abstract-pop-body">High-resolution image editing is essential for professional and creative applications, yet existing multimodal diffusion-based editors remain computationally inefficient and constrained to low resolutions. Current approaches redundantly process the entire image canvas or rely on large-scale high-resolution datasets, resulting in substantial training and inference costs. We introduce HierEdit, a region-aware hierarchical diffusion framework for efficient, scalable high-resolution editing. Our method first edits a low-resolution proxy using an off-the-shelf editor to generate a reference and localize modified regions. A hierarchical local-window MMDiT then refines only edited regions within the original high-res image while reusing the unaltered regions as conditioning. The low-res proxy further provides structural guidance and intermediate denoising supervision, ensuring consistent global semantics without full-resolution attention. HierEdit enables fast, high-fidelity editing up to 4K without specialized high-res training data, while significantly accelerating inference.</span>
               </span>
-            </a>
+              </a>
+            </div>
           </div>
         </div>
-        <div class="card-media">
+        <figure class="project-figure">
           <img src="assets/hieredit.jpg" alt="HierEdit results — region-aware high-resolution editing" loading="lazy" onerror="this.replaceWith(window.__placeholder('HierEdit', 'Region-Aware Editing'))" />
-        </div>
+        </figure>
       </article>
 
       <!-- Project 03 -->
-      <article id="atlasvid" class="project-card reveal">
-        <div class="card-text">
-          <span class="badge badge-neurips">NeurIPS 2026</span>
-          <h3 class="card-title">AtlasVid</h3>
-          <p class="card-tag">Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling</p>
-          <p class="card-desc">AtlasVid generates ultra-high-resolution long videos up to 8K and hundreds of frames with decoupled global-local modeling, achieving strong efficiency and visual quality.</p>
-          <div class="card-links">
-            <a href="https://github.com/ziyang1106/AtlasVid" target="_blank" rel="noopener" class="btn btn-primary">
-              <svg aria-hidden="true"><use href="#i-github"/></svg>
-              Code
-            </a>
-            <a href="https://arxiv.org/abs/2605.16649" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
-              <svg aria-hidden="true"><use href="#i-paper"/></svg>
-              Paper
-              <span class="abstract-pop" role="tooltip">
+      <article id="atlasvid" class="project reveal">
+        <div class="project-head">
+          <div class="project-intro">
+            <p class="project-meta"><span class="project-num">03</span><span class="venue venue-neurips">NeurIPS 2026</span></p>
+            <h3 class="project-title">AtlasVid</h3>
+            <p class="project-tag">Efficient Ultra-High-Resolution Long Video Generation via Decoupled Global-Local Modeling</p>
+          </div>
+          <div class="project-body">
+            <p class="project-desc">AtlasVid generates ultra-high-resolution long videos up to 8K and hundreds of frames with decoupled global-local modeling, achieving strong efficiency and visual quality.</p>
+            <div class="card-links">
+              <a href="https://github.com/ziyang1106/AtlasVid" target="_blank" rel="noopener" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-github"/></svg>
+                Code
+              </a>
+              <a href="https://arxiv.org/abs/2605.16649" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
+                <svg aria-hidden="true"><use href="#i-paper"/></svg>
+                Paper
+                <span class="abstract-pop" role="tooltip">
                 <span class="abstract-pop-title">Abstract · arXiv 2605.16649</span>
                 <span class="abstract-pop-body">Recent diffusion-based video generators have achieved remarkable visual fidelity and prompt controllability, yet scaling them to ultra-high-resolution (UHR) long videos remains prohibitively expensive. We present AtlasVid, which decouples global and local modeling: a low-resolution, low-FPS global semantic proxy is generated via temporally scaled RoPE, while a high-resolution detail branch performs joint denoising within local spatiotemporal windows. Trained in a resolution-agnostic fashion at 720P, AtlasVid generalizes to 4K and beyond for videos exceeding 10 seconds, achieving a 60.9× speed-up over native 4K generators while maintaining superior visual quality and requiring significantly reduced training overhead.</span>
               </span>
-            </a>
+              </a>
+            </div>
           </div>
         </div>
-        <div class="card-media">
+        <figure class="project-figure">
           <img src="assets/atlasvid.jpg" alt="AtlasVid results — long ultra-high-resolution video generation" loading="lazy" onerror="this.replaceWith(window.__placeholder('AtlasVid', '8K · Long Video'))" />
-        </div>
+        </figure>
       </article>
 
       <!-- Project 04 -->
-      <article id="superfine3d" class="project-card reveal">
-        <div class="card-text">
-          <span class="badge badge-review">Under Review</span>
-          <h3 class="card-title">SuperFine3D</h3>
-          <p class="card-tag">Efficient Global-Local Recursive Refinement for Extremely Detailed 3D Geometry Generation</p>
-          <p class="card-desc">SuperFine3D generates extremely detailed 3D geometry from a single image at a 4096&sup3; decoder grid by recursively reusing a shared refinement operator with spatial-cell attention, running 9.4&times; faster than full-attention recursion.</p>
-          <div class="card-links">
-            <a href="https://github.com/Lihhan/SuperFine3D" target="_blank" rel="noopener" class="btn btn-primary">
-              <svg aria-hidden="true"><use href="#i-github"/></svg>
-              Code
-            </a>
-            <a href="https://arxiv.org/abs/2611.29630" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
-              <svg aria-hidden="true"><use href="#i-paper"/></svg>
-              Paper
-              <span class="abstract-pop" role="tooltip">
+      <article id="superfine3d" class="project reveal">
+        <div class="project-head">
+          <div class="project-intro">
+            <p class="project-meta"><span class="project-num">04</span><span class="venue venue-review">Under Review</span></p>
+            <h3 class="project-title">SuperFine3D</h3>
+            <p class="project-tag">Efficient Global-Local Recursive Refinement for Extremely Detailed 3D Geometry Generation</p>
+          </div>
+          <div class="project-body">
+            <p class="project-desc">SuperFine3D generates extremely detailed 3D geometry from a single image at a 4096&sup3; decoder grid by recursively reusing a shared refinement operator with spatial-cell attention, running 9.4&times; faster than full-attention recursion.</p>
+            <div class="card-links">
+              <a href="https://github.com/Lihhan/SuperFine3D" target="_blank" rel="noopener" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-github"/></svg>
+                Code
+              </a>
+              <a href="https://arxiv.org/abs/2611.29630" target="_blank" rel="noopener" class="btn btn-secondary btn-paper">
+                <svg aria-hidden="true"><use href="#i-paper"/></svg>
+                Paper
+                <span class="abstract-pop" role="tooltip">
                 <span class="abstract-pop-title">Abstract · arXiv 2611.29630</span>
                 <span class="abstract-pop-body">High-resolution images contain rich visual details that require fine geometric structures for faithful 3D reconstruction. However, generating extremely detailed 3D geometry from images requires substantial computational resources and training data, making high-resolution geometry generation challenging for existing state-of-the-art models. In this paper, we present SuperFine3D, an efficient framework for generating extremely detailed 3D geometry through global-local recursive refinement. SuperFine3D learns a shared refinement operator from paired coarse-to-fine representations and recursively reuses it to progressively synthesize finer geometry beyond the training resolutions, without requiring additional paired supervision at target resolutions. To make recursive refinement computationally efficient, we introduce spatial-cell attention, which restricts high-resolution interactions to local spatial neighborhoods while maintaining bounded communication across neighboring cells. We further propose spatially anchored cross-scale guidance, which leverages globally contextualized coarse geometry to guide local detail synthesis and preserve structural consistency. In addition, geometry-aware training objectives encourage the refinement process to preserve stable geometric structures while introducing fine-grained surface details. Experiments demonstrate that SuperFine3D generates geometry at a 4096³ decoder-grid resolution, corresponding to a sparse 256³ latent lattice, using a shared refinement operator trained only on 512³–1024³ representations. Compared with a full-attention recursive baseline, SuperFine3D achieves a 9.4× speedup in end-to-end inference and reduces peak GPU memory usage by 23.0%, while improving cross-scale structural consistency and producing cleaner surfaces with finer geometric details.</span>
               </span>
-            </a>
+              </a>
+            </div>
           </div>
         </div>
-        <div class="card-media">
+        <figure class="project-figure">
           <img src="assets/superfine3d.jpg" alt="SuperFine3D results — extremely detailed 3D geometry from a single image" loading="lazy" onerror="this.replaceWith(window.__placeholder('SuperFine3D', '4096³ 3D Geometry'))" />
-        </div>
+        </figure>
       </article>
 
     </div>
