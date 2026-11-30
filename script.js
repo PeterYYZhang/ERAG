@@ -33,12 +33,6 @@
     const set = (name, v) => stage.style.setProperty(name, v.toFixed(4));
     const clamp = (v) => Math.min(1, Math.max(0, v));
 
-    // Two extra copies of each column make the roll loop seamless.
-    stage.querySelectorAll('.floor-col').forEach((col) => {
-      const set1 = [...col.children];
-      for (let i = 0; i < 2; i++) set1.forEach((img) => col.appendChild(img.cloneNode()));
-    });
-
     // Scroll position is the single source of truth: it raises the floor and moves the knob.
     const pinTop = () => parseFloat(getComputedStyle(pin).top) || 0;
     const range = () => stage.offsetHeight - pin.offsetHeight;   // 0 when pinning is off
@@ -50,7 +44,15 @@
       const p = r > 8 ? clamp((window.scrollY - start()) / r) : 0;
       const k = localKnob !== null ? localKnob : p;
       set('--p', p);
-      set('--e', 0.6 * p * (2 - p) + 0.4 * p * p * (3 - 2 * p));
+      const e = 0.6 * p * (2 - p) + 0.4 * p * p * (3 - 2 * p);
+      set('--e', e);
+      // Until the stage fills the window its bottom is below the fold; keep the controls in view,
+      // but never over the copy.
+      const room = pin.offsetHeight - copy.offsetTop - copy.offsetHeight - 170;
+      const below = pin.getBoundingClientRect().bottom - window.innerHeight;
+      const lift = Math.max(0, Math.min(below, room));
+      stage.style.setProperty('--lift', `${lift.toFixed(1)}px`);
+      window.__stage = { e, copyEnd: copy.offsetTop + copy.offsetHeight };   // read by floor.js
       set('--k', k);
       stage.classList.toggle('is-raised', p > 0.32);
       stage.classList.toggle('is-unlocked', k > 0.97);
@@ -62,14 +64,8 @@
       requestAnimationFrame(() => { queued = false; render(); });
     };
     window.addEventListener('scroll', queue, { passive: true });
-    // Start the floor just below the copy, whatever its height.
-    const measure = () => {
-      stage.style.setProperty('--copy-end', `${copy.offsetTop + copy.offsetHeight - 16}px`);
-      queue();
-    };
-    window.addEventListener('resize', measure);
-    if (document.fonts) document.fonts.ready.then(measure);
-    measure();
+    window.addEventListener('resize', queue);
+    if (document.fonts) document.fonts.ready.then(queue);
     render();
 
     // Drag the knob. A plain click or Enter still follows the link to #projects.
