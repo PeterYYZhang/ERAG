@@ -46,16 +46,46 @@
   </div>
 
   <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="container">
-      <p class="hero-eyebrow">Efficient Resolution-Agnostic Generation &amp; Editing</p>
-      <h1 class="hero-title"><span class="hero-title-muted">Efficient. Scalable.</span><br />Resolution-Agnostic.</h1>
-      <p class="hero-sub">Pushing the limits of ultra-high-resolution generation and editing.</p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">Explore projects</a>
+  <!-- Teasers scroll along a floor screen; scrolling or sliding the knob raises it to face the viewer -->
+  <section class="stage" id="stage">
+    <div class="stage-pin">
+      <div class="floor" aria-hidden="true">
+        <div class="floor-plane">
+          <div class="floor-col"><img src="assets/floor/u1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/a3.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/s1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t2.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/t1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/h1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/a1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/s3.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/a4.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/u2.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t3.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/u4.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/s2.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t5.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/u3.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/a2.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/h2.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t6.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/u5.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t4.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/t2.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/u1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/a3.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/s1.webp" width="560" height="350" alt="" decoding="async" /></div>
+          <div class="floor-col"><img src="assets/floor/a1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/s3.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/t1.webp" width="560" height="350" alt="" decoding="async" /><img src="assets/floor/h1.webp" width="560" height="350" alt="" decoding="async" /></div>
+        </div>
+      </div>
+
+      <div class="container hero-copy">
+        <p class="hero-eyebrow">Efficient Resolution-Agnostic Generation &amp; Editing</p>
+        <h1 class="hero-title"><span class="hero-title-muted">Efficient. Scalable.</span><br />Resolution-Agnostic.</h1>
+        <p class="hero-sub">Pushing the limits of ultra-high-resolution generation and editing.</p>
         <a href="team.html" class="link-more">Meet the team <span aria-hidden="true">›</span></a>
       </div>
 
+      <div class="stage-controls">
+        <a class="unlock" href="#projects" draggable="false">
+          <span class="unlock-label">Slide to unlock projects</span>
+          <span class="unlock-knob" aria-hidden="true">
+            <svg class="unlock-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="unlock-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <button class="floor-toggle" type="button" aria-label="Pause background animation" aria-pressed="false" hidden>
+          <svg class="floor-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+          <svg class="floor-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5l11 7-11 7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-band" aria-label="Highlights">
+    <div class="container">
       <ul class="stats" role="list">
         <li>
           <a class="stat" href="#ultraimagegen">
@@ -120,6 +150,7 @@
 
   <!-- ============ PROJECTS ============ -->
   <section id="projects" class="projects">
+    <div class="projects-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div class="container">
       <header class="section-head reveal">
         <h2 class="section-title">Projects</h2>
@@ -135,7 +166,7 @@
             <p class="project-tag">Efficient Ultra-High-Resolution Image Generation with Hierarchical Local Attention</p>
           </div>
           <div class="project-body">
-            <p class="project-desc">UltraImageGen generates ultra-high-resolution images up to 8K &times; 8K with a hierarchical local attention mechanism, preserving fine-grained details efficiently.</p>
+            <p class="project-desc">UltraImageGen generates ultra-high-resolution images up to 8K&nbsp;&times;&nbsp;8K with a hierarchical local attention mechanism, preserving fine-grained details efficiently.</p>
             <div class="card-links">
               <a href="https://github.com/PeterYYZhang/Scale-DiT" target="_blank" rel="noopener" class="btn btn-primary">
                 <svg aria-hidden="true"><use href="#i-github"/></svg>
